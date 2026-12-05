@@ -833,4 +833,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1693-daily-leads-and-partners](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/1693-daily-leads-and-partners) |
 | [1729-find-followers-count](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/1729-find-followers-count) |
 | [1789-primary-department-for-each-employee](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/1789-primary-department-for-each-employee) |
+| [1795-rearrange-products-table](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/1795-rearrange-products-table) |
 <!---LeetCode Topics End-->
