@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0718-maximum-length-of-repeated-subarray](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0720-longest-word-in-dictionary](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0720-longest-word-in-dictionary) |
 | [0721-accounts-merge](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0721-accounts-merge) |
+| [0769-max-chunks-to-make-sorted](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0769-max-chunks-to-make-sorted) |
 | [0809-expressive-words](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0809-expressive-words) |
 | [0819-most-common-word](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0819-most-common-word) |
 | [0821-shortest-distance-to-a-character](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0821-shortest-distance-to-a-character) |
@@ -349,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0720-longest-word-in-dictionary](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0720-longest-word-in-dictionary) |
 | [0721-accounts-merge](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0721-accounts-merge) |
 | [0767-reorganize-string](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0767-reorganize-string) |
+| [0769-max-chunks-to-make-sorted](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0769-max-chunks-to-make-sorted) |
 | [0825-friends-of-appropriate-ages](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0825-friends-of-appropriate-ages) |
 ## Bucket Sort
 |  |
@@ -453,6 +455,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0680-valid-palindrome-ii) |
 | [0763-partition-labels](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0767-reorganize-string) |
+| [0769-max-chunks-to-make-sorted](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0769-max-chunks-to-make-sorted) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -630,6 +633,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0394-decode-string](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0402-remove-k-digits) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [0769-max-chunks-to-make-sorted](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0769-max-chunks-to-make-sorted) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -639,6 +643,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0321-create-maximum-number](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0321-create-maximum-number) |
 | [0402-remove-k-digits](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0402-remove-k-digits) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [0769-max-chunks-to-make-sorted](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0769-max-chunks-to-make-sorted) |
 ## Tree
 |  |
 | ------- |
