@@ -151,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0721-accounts-merge) |
 | [0763-partition-labels](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0767-reorganize-string) |
+| [0791-custom-sort-string](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0791-custom-sort-string) |
 | [0819-most-common-word](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0819-most-common-word) |
 | [0904-fruit-into-baskets](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0904-fruit-into-baskets) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0721-accounts-merge) |
 | [0763-partition-labels](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0767-reorganize-string) |
+| [0791-custom-sort-string](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0791-custom-sort-string) |
 | [0809-expressive-words](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0809-expressive-words) |
 | [0819-most-common-word](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0819-most-common-word) |
 | [0821-shortest-distance-to-a-character](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0821-shortest-distance-to-a-character) |
@@ -354,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0767-reorganize-string) |
 | [0769-max-chunks-to-make-sorted](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0769-max-chunks-to-make-sorted) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0786-k-th-smallest-prime-fraction) |
+| [0791-custom-sort-string](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0791-custom-sort-string) |
 | [0825-friends-of-appropriate-ages](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0825-friends-of-appropriate-ages) |
 ## Bucket Sort
 |  |
