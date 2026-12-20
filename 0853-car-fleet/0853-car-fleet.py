@@ -16,7 +16,7 @@ class Solution(object):
             else:
                 prev_dist, prev_speed = stack[-1]
 
-                # Compare arrival times without floats
+                
                 if distance * prev_speed > prev_dist * spd:
                     stack.append((distance, spd))
 
