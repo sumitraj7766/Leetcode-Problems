@@ -164,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0819-most-common-word](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0819-most-common-word) |
 | [0823-binary-trees-with-factors](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0823-binary-trees-with-factors) |
 | [0846-hand-of-straights](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0846-hand-of-straights) |
+| [0869-reordered-power-of-2](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0869-reordered-power-of-2) |
 | [0888-fair-candy-swap](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0888-fair-candy-swap) |
 | [0904-fruit-into-baskets](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0904-fruit-into-baskets) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
@@ -297,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0539-minimum-time-difference](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0539-minimum-time-difference) |
 | [0556-next-greater-element-iii](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0556-next-greater-element-iii) |
 | [0633-sum-of-square-numbers](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0633-sum-of-square-numbers) |
+| [0869-reordered-power-of-2](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0869-reordered-power-of-2) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 ## Geometry
 |  |
@@ -384,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0826-most-profit-assigning-work](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0826-most-profit-assigning-work) |
 | [0846-hand-of-straights](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0846-hand-of-straights) |
 | [0853-car-fleet](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0853-car-fleet) |
+| [0869-reordered-power-of-2](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0869-reordered-power-of-2) |
 | [0888-fair-candy-swap](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0888-fair-candy-swap) |
 | [0905-sort-array-by-parity](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0905-sort-array-by-parity) |
 ## Bucket Sort
@@ -472,6 +475,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0767-reorganize-string) |
 | [0819-most-common-word](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0819-most-common-word) |
+| [0869-reordered-power-of-2](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0869-reordered-power-of-2) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 ## Greedy
 |  |
@@ -560,6 +564,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0204-count-primes) |
+| [0869-reordered-power-of-2](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0869-reordered-power-of-2) |
 ## Number Theory
 |  |
 | ------- |
