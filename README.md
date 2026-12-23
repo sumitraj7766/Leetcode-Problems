@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0832-flipping-an-image) |
 | [0846-hand-of-straights](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0846-hand-of-straights) |
 | [0853-car-fleet](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0853-car-fleet) |
+| [0870-advantage-shuffle](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0870-advantage-shuffle) |
 | [0888-fair-candy-swap](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0888-fair-candy-swap) |
 | [0904-fruit-into-baskets](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0905-sort-array-by-parity) |
@@ -387,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0846-hand-of-straights](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0846-hand-of-straights) |
 | [0853-car-fleet](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0853-car-fleet) |
 | [0869-reordered-power-of-2](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0869-reordered-power-of-2) |
+| [0870-advantage-shuffle](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0870-advantage-shuffle) |
 | [0888-fair-candy-swap](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0888-fair-candy-swap) |
 | [0905-sort-array-by-parity](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0905-sort-array-by-parity) |
 ## Bucket Sort
@@ -452,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0825-friends-of-appropriate-ages](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0825-friends-of-appropriate-ages) |
 | [0826-most-profit-assigning-work](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0826-most-profit-assigning-work) |
 | [0832-flipping-an-image](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0832-flipping-an-image) |
+| [0870-advantage-shuffle](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0870-advantage-shuffle) |
 | [0905-sort-array-by-parity](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0905-sort-array-by-parity) |
 ## Divide and Conquer
 |  |
@@ -500,6 +503,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0769-max-chunks-to-make-sorted](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0769-max-chunks-to-make-sorted) |
 | [0826-most-profit-assigning-work](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0826-most-profit-assigning-work) |
 | [0846-hand-of-straights](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0846-hand-of-straights) |
+| [0870-advantage-shuffle](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0870-advantage-shuffle) |
 ## Depth-First Search
 |  |
 | ------- |
