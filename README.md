@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0888-fair-candy-swap](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0888-fair-candy-swap) |
 | [0904-fruit-into-baskets](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0905-sort-array-by-parity) |
+| [0910-smallest-range-ii](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0910-smallest-range-ii) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0930-binary-subarrays-with-sum](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0930-binary-subarrays-with-sum) |
 | [0978-longest-turbulent-subarray](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0978-longest-turbulent-subarray) |
@@ -301,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0556-next-greater-element-iii](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0556-next-greater-element-iii) |
 | [0633-sum-of-square-numbers](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0633-sum-of-square-numbers) |
 | [0869-reordered-power-of-2](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0869-reordered-power-of-2) |
+| [0910-smallest-range-ii](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0910-smallest-range-ii) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 ## Geometry
 |  |
@@ -393,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0881-boats-to-save-people) |
 | [0888-fair-candy-swap](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0888-fair-candy-swap) |
 | [0905-sort-array-by-parity](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0905-sort-array-by-parity) |
+| [0910-smallest-range-ii](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0910-smallest-range-ii) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -508,6 +511,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0846-hand-of-straights](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0846-hand-of-straights) |
 | [0870-advantage-shuffle](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0870-advantage-shuffle) |
 | [0881-boats-to-save-people](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0881-boats-to-save-people) |
+| [0910-smallest-range-ii](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0910-smallest-range-ii) |
 ## Depth-First Search
 |  |
 | ------- |
