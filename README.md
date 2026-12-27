@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0923-3sum-with-multiplicity](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0923-3sum-with-multiplicity) |
 | [0930-binary-subarrays-with-sum](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0930-binary-subarrays-with-sum) |
 | [0937-reorder-data-in-log-files](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0937-reorder-data-in-log-files) |
+| [0939-minimum-area-rectangle](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0939-minimum-area-rectangle) |
 | [0978-longest-turbulent-subarray](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0978-longest-turbulent-subarray) |
 ## Bit Manipulation
 |  |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0923-3sum-with-multiplicity](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0923-3sum-with-multiplicity) |
 | [0930-binary-subarrays-with-sum](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0930-binary-subarrays-with-sum) |
+| [0939-minimum-area-rectangle](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0939-minimum-area-rectangle) |
 ## String
 |  |
 | ------- |
@@ -311,10 +313,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0869-reordered-power-of-2](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0869-reordered-power-of-2) |
 | [0910-smallest-range-ii](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0910-smallest-range-ii) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [0939-minimum-area-rectangle](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0939-minimum-area-rectangle) |
 ## Geometry
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0149-max-points-on-a-line) |
+| [0939-minimum-area-rectangle](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0939-minimum-area-rectangle) |
 ## Binary Search
 |  |
 | ------- |
@@ -406,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0910-smallest-range-ii](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0910-smallest-range-ii) |
 | [0923-3sum-with-multiplicity](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0923-3sum-with-multiplicity) |
 | [0937-reorder-data-in-log-files](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0937-reorder-data-in-log-files) |
+| [0939-minimum-area-rectangle](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0939-minimum-area-rectangle) |
 ## Bucket Sort
 |  |
 | ------- |
