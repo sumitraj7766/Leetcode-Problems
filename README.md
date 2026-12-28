@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0937-reorder-data-in-log-files](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0937-reorder-data-in-log-files) |
 | [0939-minimum-area-rectangle](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0939-minimum-area-rectangle) |
 | [0948-bag-of-tokens](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0948-bag-of-tokens) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0978-longest-turbulent-subarray](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0978-longest-turbulent-subarray) |
 ## Bit Manipulation
 |  |
@@ -413,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0937-reorder-data-in-log-files](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0937-reorder-data-in-log-files) |
 | [0939-minimum-area-rectangle](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0939-minimum-area-rectangle) |
 | [0948-bag-of-tokens](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0948-bag-of-tokens) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -656,6 +658,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0239-sliding-window-maximum) |
 | [0341-flatten-nested-list-iterator](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0341-flatten-nested-list-iterator) |
 | [0387-first-unique-character-in-a-string](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0387-first-unique-character-in-a-string) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -868,6 +871,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0258-add-digits) |
 | [0832-flipping-an-image](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0832-flipping-an-image) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
 ## Rolling Hash
 |  |
 | ------- |
