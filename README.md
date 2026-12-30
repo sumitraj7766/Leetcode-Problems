@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0948-bag-of-tokens](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0948-bag-of-tokens) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0954-array-of-doubled-pairs](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0954-array-of-doubled-pairs) |
+| [0969-pancake-sorting](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0969-pancake-sorting) |
 | [0978-longest-turbulent-subarray](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0978-longest-turbulent-subarray) |
 ## Bit Manipulation
 |  |
@@ -418,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0948-bag-of-tokens](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0948-bag-of-tokens) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0954-array-of-doubled-pairs](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0954-array-of-doubled-pairs) |
+| [0969-pancake-sorting](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0969-pancake-sorting) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -486,6 +488,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0905-sort-array-by-parity) |
 | [0923-3sum-with-multiplicity](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0923-3sum-with-multiplicity) |
 | [0948-bag-of-tokens](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0948-bag-of-tokens) |
+| [0969-pancake-sorting](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0969-pancake-sorting) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -539,6 +542,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0910-smallest-range-ii](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0910-smallest-range-ii) |
 | [0948-bag-of-tokens](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0948-bag-of-tokens) |
 | [0954-array-of-doubled-pairs](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0954-array-of-doubled-pairs) |
+| [0969-pancake-sorting](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0969-pancake-sorting) |
 ## Depth-First Search
 |  |
 | ------- |
