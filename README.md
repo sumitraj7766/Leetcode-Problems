@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0954-array-of-doubled-pairs](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0954-array-of-doubled-pairs) |
 | [0969-pancake-sorting](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0969-pancake-sorting) |
 | [0973-k-closest-points-to-origin](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0973-k-closest-points-to-origin) |
+| [0976-largest-perimeter-triangle](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0976-largest-perimeter-triangle) |
 | [0978-longest-turbulent-subarray](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0978-longest-turbulent-subarray) |
 ## Bit Manipulation
 |  |
@@ -325,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0939-minimum-area-rectangle](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0939-minimum-area-rectangle) |
 | [0973-k-closest-points-to-origin](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0973-k-closest-points-to-origin) |
+| [0976-largest-perimeter-triangle](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0976-largest-perimeter-triangle) |
 ## Geometry
 |  |
 | ------- |
@@ -428,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0954-array-of-doubled-pairs](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0954-array-of-doubled-pairs) |
 | [0969-pancake-sorting](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0969-pancake-sorting) |
 | [0973-k-closest-points-to-origin](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0973-k-closest-points-to-origin) |
+| [0976-largest-perimeter-triangle](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0976-largest-perimeter-triangle) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -552,6 +555,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0948-bag-of-tokens](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0948-bag-of-tokens) |
 | [0954-array-of-doubled-pairs](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0954-array-of-doubled-pairs) |
 | [0969-pancake-sorting](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0969-pancake-sorting) |
+| [0976-largest-perimeter-triangle](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0976-largest-perimeter-triangle) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -908,6 +912,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0455-assign-cookies) |
+| [0976-largest-perimeter-triangle](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0976-largest-perimeter-triangle) |
 ## Database
 |  |
 | ------- |
@@ -980,4 +985,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0973-k-closest-points-to-origin) |
+## Polygons
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/sumitraj7766/Leetcode-Problems/tree/master/0976-largest-perimeter-triangle) |
 <!---LeetCode Topics End-->
